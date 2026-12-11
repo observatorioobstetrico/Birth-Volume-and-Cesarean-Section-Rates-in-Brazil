@@ -1,6 +1,6 @@
 # Birth Volume and Cesarean Delivery Rates in Brazil: A Nationwide Multilevel Analysis&nbsp;
 
-## Variables (`data/facility_years.csv`)
+## Variables (`facility_years.csv`)
 
 | Variable | Description |
 | :---- | :---- |
